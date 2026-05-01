@@ -9,6 +9,10 @@ I build **deterministic automation systems** that replace guesswork with causal 
   - Three-gate architecture: Q1 (state) → Q1.5 (causal impossibility) → Q2 (file intersection)
   - 0% false blame rate · 100% benchmark accuracy · Safe ESCALATE when uncertain
 
+#### ✍️ Writing
+
+- [Your CI System Is Lying to You](https://gist.github.com/zhangbin0027/400d59c5ccdd91db472747558e12222a) — Why 30–40% of CI failures blame the wrong developer, and a causal reasoning approach to fix it
+
 #### 🧠 Interests
 
 - CI/CD failure analysis & root cause attribution
